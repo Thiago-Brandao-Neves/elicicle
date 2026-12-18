@@ -100,6 +100,8 @@ body:has(#modelos:target) .menu a[href="#modelos"]::after,
 body:has(#sobre:target) .menu a[href="#sobre"]::after,
 body:has(#contato:target) .menu a[href="#contato"]::after {
   opacity: 1;
+  width: 0%;
+  animation: expand 0.2s ease-out forwards;
 }
 
 .botao-login {
@@ -484,6 +486,12 @@ footer p {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes expand {
+  to {
+    width: 100%;
   }
 }
 
