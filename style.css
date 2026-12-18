@@ -327,11 +327,13 @@ section[id] {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
+  align-items: start;
 }
 
 .cartao-moto {
   position: relative;
   min-height: 430px;
+  height: fit-content;
   padding: 24px;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -457,6 +459,16 @@ footer p {
 
 .conteudo-hero {
   animation: revelar-conteudo 0.55s ease-out both;
+}
+
+.descricao{
+  display: none;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.descricao.ativa{
+  display: block;
 }
 
 .imagem-hero {
